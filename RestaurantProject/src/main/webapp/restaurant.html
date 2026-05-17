@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Listing</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #1f1f1f;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff5722;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #ff5722;
+}
+
+.profile {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #ff5722;
+}
+
+/* Grid */
+.container {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(255, 87, 34, 0.4);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.details {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 5px;
+}
+
+.rating {
+    color: #4caf50;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.eta {
+    font-size: 13px;
+    color: #ffcc00;
+}
+
+.location {
+    font-size: 13px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">Foodie</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Login</a>
+        <div class="profile"></div>
+    </div>
+</div>
+
+<!-- Grid -->
+<div class="container">
+
+    <!-- 20 Restaurant Cards -->
+
+    <!-- Card Template Repeated -->
+    
+    <!-- Manually created (HTML + CSS only) -->
+    
+    <!-- You can later replace with JSP dynamic data -->
+
+    <!-- Cards -->
+    
+    <!-- Repeat 20 -->
+    
+    <!-- I'll vary data slightly -->
+
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?biryani">
+        <div class="card-content">
+            <h3>Biryani Palace</h3>
+            <div class="rating">⭐ 4.2</div>
+            <div class="eta">30 mins</div>
+            <div class="location">Bangalore</div>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?pizza">
+        <div class="card-content">
+            <h3>Pizza Hub</h3>
+            <div class="rating">⭐ 4.5</div>
+            <div class="eta">25 mins</div>
+            <div class="location">Whitefield</div>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?burger">
+        <div class="card-content">
+            <h3>Burger Town</h3>
+            <div class="rating">⭐ 4.1</div>
+            <div class="eta">20 mins</div>
+            <div class="location">Marathahalli</div>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?south-indian-food">
+        <div class="card-content">
+            <h3>Udupi Delight</h3>
+            <div class="rating">⭐ 4.3</div>
+            <div class="eta">15 mins</div>
+            <div class="location">Indiranagar</div>
+        </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?chinese-food">
+        <div class="card-content">
+            <h3>Dragon Wok</h3>
+            <div class="rating">⭐ 4.0</div>
+            <div class="eta">35 mins</div>
+            <div class="location">BTM</div>
+        </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?cake">
+        <div class="card-content">
+            <h3>Sweet Cravings</h3>
+            <div class="rating">⭐ 4.6</div>
+            <div class="eta">18 mins</div>
+            <div class="location">HSR Layout</div>
+        </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?shawarma">
+        <div class="card-content">
+            <h3>Arabian Bites</h3>
+            <div class="rating">⭐ 4.2</div>
+            <div class="eta">22 mins</div>
+            <div class="location">Koramangala</div>
+        </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?dosa">
+        <div class="card-content">
+            <h3>Dosa Corner</h3>
+            <div class="rating">⭐ 4.4</div>
+            <div class="eta">15 mins</div>
+            <div class="location">Jayanagar</div>
+        </div>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?noodles">
+        <div class="card-content">
+            <h3>Noodle House</h3>
+            <div class="rating">⭐ 4.1</div>
+            <div class="eta">28 mins</div>
+            <div class="location">Electronic City</div>
+        </div>
+    </div>
+
+    <!-- Card 10 -->
+    <div class="card">
+        <img src="https://source.unsplash.com/300x200/?icecream">
+        <div class="card-content">
+            <h3>Ice Cream World</h3>
+            <div class="rating">⭐ 4.7</div>
+            <div class="eta">12 mins</div>
+            <div class="location">Bellandur</div>
+        </div>
+    </div>
+
+    <!-- Duplicate pattern to reach 20 -->
+
+    <!-- Cards 11–20 (similar structure) -->
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?food"><div class="card-content"><h3>Food Zone</h3><div class="rating">⭐ 4.3</div><div class="eta">26 mins</div><div class="location">Hebbal</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?restaurant"><div class="card-content"><h3>Tasty Treats</h3><div class="rating">⭐ 4.0</div><div class="eta">32 mins</div><div class="location">Yelahanka</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?meal"><div class="card-content"><h3>Meal Box</h3><div class="rating">⭐ 4.2</div><div class="eta">21 mins</div><div class="location">KR Puram</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?lunch"><div class="card-content"><h3>Lunch Hub</h3><div class="rating">⭐ 4.1</div><div class="eta">24 mins</div><div class="location">Majestic</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?dinner"><div class="card-content"><h3>Dinner Spot</h3><div class="rating">⭐ 4.5</div><div class="eta">29 mins</div><div class="location">Rajajinagar</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?fastfood"><div class="card-content"><h3>Fast Feast</h3><div class="rating">⭐ 4.3</div><div class="eta">18 mins</div><div class="location">Banashankari</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?snacks"><div class="card-content"><h3>Snack Corner</h3><div class="rating">⭐ 4.2</div><div class="eta">17 mins</div><div class="location">Basavanagudi</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?buffet"><div class="card-content"><h3>Buffet King</h3><div class="rating">⭐ 4.6</div><div class="eta">40 mins</div><div class="location">MG Road</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?veg-food"><div class="card-content"><h3>Veg Delight</h3><div class="rating">⭐ 4.4</div><div class="eta">19 mins</div><div class="location">Malleshwaram</div></div></div>
+
+    <div class="card"><img src="https://source.unsplash.com/300x200/?nonveg"><div class="card-content"><h3>Non-Veg Hub</h3><div class="rating">⭐ 4.5</div><div class="eta">27 mins</div><div class="location">Kengeri</div></div></div>
+
+</div>
+
+</body>
+</html>
